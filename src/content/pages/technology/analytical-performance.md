@@ -1,5 +1,5 @@
 ---
-title: "Analytical Performance: What Our Platform Measures and How to Read It"
+title: "Analytical Performance for Veterinary POCT"
 slug: "technology/analytical-performance"
 description: "LoB, LoD, LoQ, measuring interval, precision and lot-to-lot consistency for Migibio's FICT platform, defined in CLSI terms with the questions buyers should ask any vendor."
 faq:

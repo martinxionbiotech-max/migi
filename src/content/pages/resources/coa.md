@@ -1,5 +1,5 @@
 ---
-title: "Certificates of Analysis: What a Batch Record Should Tell You"
+title: "Certificates of Analysis: What to Check"
 slug: "resources/coa"
 description: "How to read a CoA, which fields make it useful for release decisions, and what to do when a batch certificate is missing or does not match the lot in hand."
 faq:

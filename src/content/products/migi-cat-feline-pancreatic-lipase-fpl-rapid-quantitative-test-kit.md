@@ -1,7 +1,7 @@
 ---
-title: "fPL Feline Pancreatic Lipase Test Kit"
+title: "Feline Pancreatitis Test Kit (fPL)"
 slug: "migi-cat-feline-pancreatic-lipase-fpl-rapid-quantitative-test-kit"
-description: "Quantitative Feline Pancreatic Lipase (fPL) fluorescence test for feline — 10–20 min results. ISO9001/GMP."
+description: "Quantitative fPL fluorescence immunoassay for feline pancreatitis, with results in 10–20 minutes on Migibio FIA680/FIA880 analyzers. For veterinary use."
 category: "canine-feline"
 catNo: "MG-CA-R015"
 image: "/images/migi-cat-feline-pancreatic-lipase-fpl-rapid-quantitative-test-kit.png"

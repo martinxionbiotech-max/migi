@@ -1,7 +1,7 @@
 ---
-title: "Feline NT-proBNP Heart Test Kit"
+title: "Feline NT-proBNP Test Kit"
 slug: "migi-cat-feline-n-terminal-pro-brain-natriuretic-peptide-fnt-probnp-rapid-quantitative-test-kit"
-description: "Quantitative Feline N-Terminal Pro-Brain Natriuretic Peptide (fNT-proBNP) fluorescence test for feline — 10–20 min results. ISO9001/GMP."
+description: "Quantitative feline NT-proBNP fluorescence immunoassay for cardiac biomarker testing, with results in 10–20 minutes on Migibio FIA680/FIA880 analyzers."
 category: "canine-feline"
 catNo: "MG-CA-R023"
 image: "/images/migi-cat-feline-n-terminal-pro-brain-natriuretic-peptide-fnt-probnp-rapid-quantitative-test-kit.png"

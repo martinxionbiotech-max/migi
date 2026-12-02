@@ -1,5 +1,5 @@
 ---
-title: "Compare Methods and Platforms: What Each Trade-Off Actually Costs"
+title: "Compare Veterinary Diagnostic Methods"
 slug: "compare"
 description: "Side-by-side comparisons of diagnostic methods and platforms — fluorescence immunochromatography against lateral flow, ELISA, PCR and chemiluminescence, in-house against send-out, and analyzer selection."
 faq:

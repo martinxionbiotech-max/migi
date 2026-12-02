@@ -1,5 +1,5 @@
 ---
-title: "Vector-Borne and Heartworm Testing: The Clinical Need, and Where a POCT Menu Ends"
+title: "Vector-Borne & Heartworm Testing"
 slug: "diseases/vector-borne"
 description: "Heartworm, Anaplasma, Ehrlichia, Borrelia and Babesia in dogs: what each test format detects, why timing and geography change interpretation, and how to plan a testing strategy when the in-clinic menu does not cover every agent."
 faq:

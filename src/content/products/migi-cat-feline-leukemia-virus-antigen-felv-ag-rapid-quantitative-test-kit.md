@@ -1,7 +1,7 @@
 ---
-title: "FeLV-Ag Feline Leukemia Virus Antigen Test Kit"
+title: "Feline Leukemia Test Kit (FeLV-Ag)"
 slug: "migi-cat-feline-leukemia-virus-antigen-felv-ag-rapid-quantitative-test-kit"
-description: "Quantitative feline leukemia virus antigen (FeLV-Ag) fluorescence test — 10–20 min results. ISO9001/GMP."
+description: "Quantitative FeLV-Ag fluorescence immunoassay for feline leukemia virus antigen testing, with results in 10–20 minutes on Migibio FIA680/FIA880 analyzers."
 category: "canine-feline"
 catNo: "MG-CA-R028"
 image: "/images/migi-cat-feline-leukemia-virus-antigen-felv-ag-rapid-quantitative-test-kit.png"

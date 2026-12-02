@@ -1,7 +1,7 @@
 ---
-title: "fTT4 Feline Total Thyroxine Test Kit"
+title: "Feline T4 Test Kit (fTT4)"
 slug: "migi-cat-feline-total-thyroxine-ftt4-rapid-quantitative-test-kit"
-description: "Quantitative Feline Total Thyroxine (fTT4) fluorescence test for feline — 10–20 min results. ISO9001/GMP."
+description: "Quantitative fTT4 fluorescence immunoassay for feline thyroid testing, with results in 10–20 minutes on Migibio FIA680/FIA880 analyzers. For veterinary use."
 category: "canine-feline"
 catNo: "MG-CA-R023"
 image: "/images/migi-cat-feline-total-thyroxine-ftt4-rapid-quantitative-test-kit.png"

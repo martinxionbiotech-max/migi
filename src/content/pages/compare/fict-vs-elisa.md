@@ -1,5 +1,5 @@
 ---
-title: "FICT vs ELISA: Point-of-Care Single Tests Against Batch Laboratory Assays"
+title: "FICT vs ELISA: Single Test vs Batch"
 slug: "compare/fict-vs-elisa"
 description: "Where enzyme-linked immunosorbent assay still wins, where a point-of-care fluorescence assay is the better instrument, and how to decide based on turnaround, volume, precision and what the result will be used for."
 faq:

@@ -1,5 +1,5 @@
 ---
-title: "FIA680 vs FIA880: Choosing by Peak Load, Not by Brochure Numbers"
+title: "FIA680 vs FIA880: Peak Load, Not Brochures"
 slug: "compare/fia680-vs-fia880"
 description: "A decision framework for the two analyzers: single-channel simplicity against six-channel parallel throughput, and the clinic profiles where each one actually fits."
 faq:

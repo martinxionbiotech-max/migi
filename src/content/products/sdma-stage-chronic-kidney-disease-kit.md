@@ -1,7 +1,7 @@
 ---
-title: "SDMA Chronic Kidney Disease Test Kit"
+title: "Veterinary SDMA Test Kit"
 slug: "sdma-stage-chronic-kidney-disease-kit"
-description: "Quantitative SDMA test for early CKD detection in dogs and cats — muscle-mass-independent, 10–20 min."
+description: "Quantitative SDMA fluorescence immunoassay for canine and feline kidney disease, with results in 10–20 minutes on Migibio FIA680/FIA880 analyzers."
 category: "canine-feline"
 image: "/images/sdma-stage-chronic-kidney-disease-kit.png"
 order: 37

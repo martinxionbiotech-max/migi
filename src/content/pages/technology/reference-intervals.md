@@ -1,5 +1,5 @@
 ---
-title: "Reference Intervals for Quantitative Veterinary POCT: Why They Cannot Be Borrowed"
+title: "Reference Intervals for Veterinary POCT"
 slug: "technology/reference-intervals"
 description: "Reference intervals are valid only for the analyser, reagent and method that produced them: why platform-specific intervals matter, how they are established, and how reference change values enable monitoring."
 faq:

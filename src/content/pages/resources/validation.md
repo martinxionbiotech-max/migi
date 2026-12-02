@@ -1,5 +1,5 @@
 ---
-title: "Validation Summaries: What We Can Show and What We Cannot Yet"
+title: "Validation Summaries: What We Can Show"
 slug: "resources/validation"
 description: "The current validation status per assay, what a validation summary contains, why independent third-party studies are not yet published, and how to request the documentation that exists."
 faq:

@@ -1,7 +1,7 @@
 ---
-title: "OEM/ODM & Manufacturing"
+title: "Veterinary Test Kit Manufacturer / OEM"
 slug: "oem-odm"
-description: "Migibio OEM/ODM and private-label manufacturing for veterinary POCT reagents and analyzers — capabilities, quality system and customization options."
+description: "Migibio OEM/ODM and private-label manufacturing for veterinary POCT reagents and analyzers: capabilities, quality system, customisation, MOQ and documentation."
 ---
 
 # OEM/ODM & Manufacturing

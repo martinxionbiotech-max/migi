@@ -1,5 +1,5 @@
 ---
-title: "Units and Reporting: Why 'Tu/ml' Needs a Definition Before It Needs a Marketing Page"
+title: "Units & Reporting in Veterinary POCT"
 slug: "technology/units-and-reporting"
 description: "Reporting units, relative versus mass concentration, decimals and rounding, below-LoQ and above-range conventions — and why an undefined test unit undermines an otherwise credible quantitative assay."
 faq:

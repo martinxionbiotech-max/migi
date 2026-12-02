@@ -1,5 +1,5 @@
 ---
-title: "Feline Hyperthyroidism (fT4)"
+title: "Feline Hyperthyroidism Test (fT4)"
 slug: "feline-hyperthyroidism"
 species: "feline"
 clinicalContext: "Feline hyperthyroidism is a common endocrine disease of older cats caused by excessive thyroid hormone production. Total thyroxine (fT4) is a primary screening aid; quantitative measurement supports diagnosis and subsequent monitoring of therapy. Point-of-care testing returns an objective fT4 concentration that can be combined with clinical signs and age-appropriate reference ranges."

@@ -1,7 +1,7 @@
 ---
-title: "Technology Reference: How the Numbers Are Produced and Supported"
+title: "Veterinary POCT Technology Reference"
 slug: "technology"
-description: "The technical foundation behind Migibio's quantitative results: detection definitions, precision, method comparison, reference intervals, clinical performance, sample handling, interference, quality control, calibration and reporting units."
+description: "How Migibio’s fluorescence immunoassay platform produces quantitative veterinary POCT results: calibration, precision, reference intervals and method comparison."
 faq:
   - q: "Where should I start if I am evaluating the platform technically?"
     a: "Start with analytical performance (LoB, LoD, LoQ, measuring interval) and reference intervals. Those two pages determine whether a reported number can be interpreted at all. Precision and method comparison follow, because they determine whether a change between two visits is real."

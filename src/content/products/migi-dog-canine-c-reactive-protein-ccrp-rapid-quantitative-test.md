@@ -1,7 +1,7 @@
 ---
-title: "cCRP Canine C-reactive Protein Test Kit"
+title: "Veterinary CRP Test Kit (cCRP)"
 slug: "migi-dog-canine-c-reactive-protein-ccrp-rapid-quantitative-test"
-description: "Quantitative Canine C-reactive Protein (cCRP) fluorescence test for canine — 10–20 min results. ISO9001/GMP."
+description: "Quantitative cCRP fluorescence immunoassay for canine inflammation, with results in 10–20 minutes on Migibio FIA680/FIA880 analyzers. For veterinary use."
 category: "canine-feline"
 catNo: "MG-CA-R001"
 image: "/images/migi-dog-canine-c-reactive-protein-ccrp-rapid-quantitative-test.png"

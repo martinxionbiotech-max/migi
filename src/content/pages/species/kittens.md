@@ -1,7 +1,7 @@
 ---
-title: "Kittens: Panleukopenia, Retrovirus Timing and the Six-Month Rule"
+title: "Kittens: Panleukopenia & Retrovirus Testing"
 slug: "species/kittens"
-description: "Testing in the first year of a cat's life: why panleukopenia antigen matters most, why retrovirus results before six months are provisional, and how to avoid a lifelong diagnosis made on a maternal antibody."
+description: "Kittens need different testing windows for panleukopenia, retrovirus and maternal antibody; this guide covers timing, interpretation and POCT limits."
 faq:
   - q: "Why should a kitten's FIV result be repeated after six months?"
     a: "Kittens acquire maternal antibody that can persist for weeks to months, producing a positive antibody result in an uninfected kitten. Repeating after the maternal antibody window prevents a lifelong diagnosis — and a rehoming or euthanasia decision — based on transferred antibody."

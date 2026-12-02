@@ -1,5 +1,5 @@
 ---
-title: "Inflammatory Disease Testing: Reading Magnitude, Not Just Presence"
+title: "Inflammatory Disease Testing: Magnitude"
 slug: "diseases/inflammatory"
 description: "Using acute-phase proteins in dogs and cats: which marker to choose per species, how to read magnitude and trend, and why a single normal or high value rarely settles the question."
 faq:

@@ -1,5 +1,5 @@
 ---
-title: "Quality Control in a Point-of-Care Clinic: What to Run, How Often, and What to Do When It Fails"
+title: "Quality Control for Veterinary POCT"
 slug: "technology/quality-control"
 description: "A tiered quality control plan for veterinary POCT: control materials, monitoring rules, lot-change verification, and the decision rules that separate a real shift from normal variation."
 faq:

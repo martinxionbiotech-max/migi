@@ -1,5 +1,5 @@
 ---
-title: "Clinical Performance: Sensitivity, Specificity and Why Prevalence Changes Everything"
+title: "Clinical Performance: Sensitivity & Specificity"
 slug: "technology/clinical-performance"
 description: "How diagnostic sensitivity and specificity are established, why predictive values shift with prevalence, and what a credible clinical performance section must state about population, reference standard and sample size."
 faq:

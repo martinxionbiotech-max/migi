@@ -1,7 +1,7 @@
 ---
-title: "Resources: Documentation, Certificates and Validation Records"
+title: "Resources: IFU, Certificates & Validation"
 slug: "resources"
-description: "Where to find instructions for use, batch certificates, validation summaries and quality certificates for Migibio products — and how to request documents that are not yet published online."
+description: "Migibio resource library: IFU, certificates of analysis, validation summaries and quality documents, plus what is available on request."
 faq:
   - q: "Can I download an IFU directly from this site?"
     a: "Not yet. Electronic copies of current instructions for use are available on request from technical support while the document library is being published. Always confirm the version and effective date of any IFU you receive."
@@ -67,7 +67,7 @@ Most vendor resource pages present a complete-looking set of icons. In practice,
 
 ## Related pages
 
-- [Regulatory compliance](/regulatory-compliance/) · [Support and downloads](/support/)
+- [Regulatory compliance](/regulatory-compliance/) · [Support and downloads](/support/) · [Certificates of analysis](/resources/coa/)
 - [Analytical performance](/technology/analytical-performance/) · [Validation status on the research page](/research/)
 - [Shipping, returns and warranty](/shipping-returns-warranty/)
 

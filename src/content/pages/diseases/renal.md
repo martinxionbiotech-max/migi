@@ -1,5 +1,5 @@
 ---
-title: "Renal Testing: Three Markers, One Question, and What Each Cannot Answer"
+title: "Renal Testing: Three Markers, One Question"
 slug: "diseases/renal"
 description: "Creatinine, SDMA and cystatin C in dogs and cats: when they disagree, what that means, why filtration markers say nothing about proteinuria or concentrating ability, and how to structure a renal workup."
 faq:

@@ -1,5 +1,5 @@
 ---
-title: "Calibration and Traceability: What 'Traceable' Actually Means for a Veterinary Assay"
+title: "Calibration & Traceability in Veterinary POCT"
 slug: "technology/calibration-traceability"
 description: "How lot-specific calibration works on the FICT platform, what the traceability chain looks like, and why many veterinary analytes have no certified reference material — stated plainly rather than implied away."
 faq:

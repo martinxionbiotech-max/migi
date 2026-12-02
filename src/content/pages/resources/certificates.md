@@ -1,5 +1,5 @@
 ---
-title: "Certificates and Quality System: Scope Matters More Than the Logo"
+title: "Certificates & Quality Scope"
 slug: "resources/certificates"
 description: "How to read ISO 13485 and ISO 9001 certificates: what the scope actually covers, why a certificate is not a product certification, and which questions to ask during supplier qualification."
 faq:

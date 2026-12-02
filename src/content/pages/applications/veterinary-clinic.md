@@ -1,5 +1,5 @@
 ---
-title: "In-Clinic POCT: Choosing Capacity, Menu and Workflow Before You Buy"
+title: "In-Clinic Veterinary POCT: Capacity & Workflow"
 slug: "applications/veterinary-clinic"
 description: "A practical framework for veterinary clinics evaluating quantitative point-of-care testing: how to size the analyzer to actual test volume, which tests change same-visit decisions, and how to run the workflow without adding staff time."
 faq:

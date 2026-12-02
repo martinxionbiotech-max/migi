@@ -1,5 +1,5 @@
 ---
-title: "Puppies: Maternal Antibody, Vaccination Windows and What a Test Actually Tells You"
+title: "Puppies: Maternal Antibody & Vaccination"
 slug: "species/puppies"
 description: "Testing in the first year: why maternal antibody confounds both antigen and antibody results, when parvovirus and distemper testing changes management, and the vaccination-timing questions a test cannot answer."
 faq:

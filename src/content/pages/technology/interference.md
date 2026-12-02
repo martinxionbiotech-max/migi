@@ -1,5 +1,5 @@
 ---
-title: "Interference and Cross-Reactivity in Immunoassays: What to Test and What to Report"
+title: "Interference & Cross-Reactivity"
 slug: "technology/interference"
 description: "Hemolysis, lipemia, icterus, biotin, heterophile antibodies and cross-reacting analytes — how interference is tested, how it should be reported, and why 'no interference observed' needs a concentration."
 faq:

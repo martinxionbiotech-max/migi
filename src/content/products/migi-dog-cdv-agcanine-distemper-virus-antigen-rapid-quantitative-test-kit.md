@@ -1,7 +1,7 @@
 ---
-title: "CDV-Ag Canine Distemper Virus Antigen Test Kit"
+title: "Canine Distemper Test Kit (CDV-Ag)"
 slug: "migi-dog-cdv-agcanine-distemper-virus-antigen-rapid-quantitative-test-kit"
-description: "Quantitative canine distemper virus antigen (CDV-Ag) fluorescence test — 10–20 min results. ISO9001/GMP."
+description: "Quantitative CDV-Ag fluorescence immunoassay for canine distemper virus antigen testing, with results in 10–20 minutes on Migibio FIA680/FIA880 analyzers."
 category: "canine-feline"
 catNo: "MG-CA-R004"
 image: "/images/migi-dog-cdv-agcanine-distemper-virus-antigen-rapid-quantitative-test-kit.png"

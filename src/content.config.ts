@@ -33,6 +33,7 @@ const blog = defineCollection({
     description: z.string().optional(),
     pubDate: z.coerce.date().optional(),
     category: z.string().optional(),  // 'blog' | 'core-technology'
+    relatedProducts: z.array(z.string()).optional(),
     faq: z.array(z.object({ q: z.string(), a: z.string() })).optional(),
   }),
 });

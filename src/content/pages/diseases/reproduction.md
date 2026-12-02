@@ -1,5 +1,5 @@
 ---
-title: "Reproduction Testing: Timing, Confirming, and the Order That Matters"
+title: "Reproduction Testing: Timing & Order"
 slug: "diseases/reproduction"
 description: "Progesterone and relaxin in breeding management: which hormone answers which question, why the sequence matters more than the assay, and how to handle the failing or repeat-breeder bitch."
 faq:

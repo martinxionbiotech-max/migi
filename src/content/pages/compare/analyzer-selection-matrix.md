@@ -1,5 +1,5 @@
 ---
-title: "Analyzer Selection Matrix: Four Variables That Decide the Purchase"
+title: "Analyzer Selection Matrix"
 slug: "compare/analyzer-selection-matrix"
 description: "A weighted selection framework for veterinary point-of-care analyzers based on peak concurrent demand, test menu fit, space and staffing, and total cost — with the scoring logic exposed so you can disagree with it."
 faq:

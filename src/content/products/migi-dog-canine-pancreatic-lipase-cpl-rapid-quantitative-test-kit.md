@@ -1,7 +1,7 @@
 ---
-title: "cPL Canine Pancreatic Lipase Test Kit"
+title: "Canine Pancreatitis Test Kit (cPL)"
 slug: "migi-dog-canine-pancreatic-lipase-cpl-rapid-quantitative-test-kit"
-description: "Quantitative Canine Pancreatic Lipase (cPL) fluorescence test for canine — 10–20 min results. ISO9001/GMP."
+description: "Quantitative cPL fluorescence immunoassay for canine pancreatitis, with results in 10–20 minutes on Migibio FIA680/FIA880 analyzers. For veterinary use."
 category: "canine-feline"
 catNo: "MG-CA-R014"
 image: "/images/migi-dog-canine-pancreatic-lipase-cpl-rapid-quantitative-test-kit.png"

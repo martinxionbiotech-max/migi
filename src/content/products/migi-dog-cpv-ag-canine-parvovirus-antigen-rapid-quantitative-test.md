@@ -1,7 +1,7 @@
 ---
-title: "CPV-Ag Canine Parvovirus Antigen Test"
+title: "Canine Parvovirus Test Kit (CPV-Ag)"
 slug: "migi-dog-cpv-ag-canine-parvovirus-antigen-rapid-quantitative-test"
-description: "Quantitative canine parvovirus antigen (CPV-Ag) fluorescence test — 10–20 min results. ISO9001/GMP."
+description: "Quantitative CPV-Ag fluorescence immunoassay for canine rectal swabs, results in 10–20 minutes on Migibio FIA680/FIA880 analyzers. For veterinary use."
 category: "canine-feline"
 catNo: "MG-CA-R002"
 image: "/images/migi-dog-cpv-ag-canine-parvovirus-antigen-rapid-quantitative-test.png"

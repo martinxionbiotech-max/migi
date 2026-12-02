@@ -1,7 +1,7 @@
 ---
-title: "cRelaxin Canine Relaxin Test Kit"
+title: "Dog Pregnancy Test Kit (Relaxin)"
 slug: "migi-dog-canine-relaxin-crelaxin-rapid-quantitative-test-kit"
-description: "Quantitative Canine Relaxin (cRelaxin) fluorescence test for canine — 10–20 min results. ISO9001/GMP."
+description: "Quantitative canine relaxin fluorescence immunoassay for dog pregnancy confirmation, with results in 10–20 minutes on Migibio FIA680/FIA880 analyzers."
 category: "canine-feline"
 catNo: "MG-CA-R021"
 image: "/images/migi-dog-canine-relaxin-crelaxin-rapid-quantitative-test-kit.png"

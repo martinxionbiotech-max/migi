@@ -1,5 +1,5 @@
 ---
-title: "Feline Coronavirus / FIP (FCoV)"
+title: "Feline Infectious Peritonitis Test (FIP)"
 slug: "feline-coronavirus-fip"
 species: "feline"
 clinicalContext: "Feline coronavirus (FCoV) is a common, usually mild enteric infection; feline infectious peritonitis (FIP) is a rare but serious consequence that develops when the virus mutates within an individual cat. FCoV antigen testing supports identification of active shedding, but a positive FCoV test alone does not diagnose FIP. Point-of-care quantitative testing can measure viral shedding and support management in multi-cat environments."

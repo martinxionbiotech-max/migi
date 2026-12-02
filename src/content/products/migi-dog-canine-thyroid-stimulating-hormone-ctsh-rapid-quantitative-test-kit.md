@@ -1,7 +1,7 @@
 ---
-title: "cTSH Canine Thyroid Stimulating Hormone Test Kit"
+title: "Canine Thyroid Test Kit (cTSH)"
 slug: "migi-dog-canine-thyroid-stimulating-hormone-ctsh-rapid-quantitative-test-kit"
-description: "Quantitative Canine Thyroid Stimulating Hormone (cTSH) fluorescence test for canine — 10–20 min results. ISO9001/GMP."
+description: "Quantitative cTSH fluorescence immunoassay for canine thyroid testing, with results in 10–20 minutes on Migibio FIA680/FIA880 analyzers. For veterinary use."
 category: "canine-feline"
 catNo: "MG-CA-R017"
 image: "/images/migi-dog-canine-thyroid-stimulating-hormone-ctsh-rapid-quantitative-test-kit.png"

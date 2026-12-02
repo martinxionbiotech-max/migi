@@ -1,5 +1,5 @@
 ---
-title: "FICT vs Lateral Flow (Colloidal Gold): What Changes When the Reader Does the Judging"
+title: "FICT vs Lateral Flow: Reader vs Visual"
 slug: "compare/fict-vs-lfia"
 description: "A dimension-by-dimension comparison of fluorescence immunochromatography and conventional colloidal-gold lateral flow: result type, dynamic range, operator dependence, record keeping and the cases where a simple strip is still the right choice."
 faq:

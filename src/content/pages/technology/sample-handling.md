@@ -1,5 +1,5 @@
 ---
-title: "Sample Handling: Where Most Point-of-Care Errors Actually Come From"
+title: "Sample Handling in Veterinary POCT"
 slug: "technology/sample-handling"
 description: "Specimen matrix, anticoagulant compatibility, centrifugation, storage and freeze-thaw limits for FICT assays — and why pre-analytical error outweighs analytical imprecision in routine clinic use."
 faq:

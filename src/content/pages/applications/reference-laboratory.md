@@ -1,5 +1,5 @@
 ---
-title: "Point-of-Care Testing in a Reference Laboratory: Where It Fits and Where It Does Not"
+title: "POCT in a Reference Laboratory"
 slug: "applications/reference-laboratory"
 description: "Where quantitative POCT adds value in a reference laboratory — STAT samples, overflow capacity, after-hours cover and analyzer downtime — and the acceptance criteria to apply before adding a second measurement platform."
 faq:

@@ -1,5 +1,5 @@
 ---
-title: "Infectious Disease Testing: Choosing the Right Test for the Sign"
+title: "Infectious Disease Testing: Choose by Sign"
 slug: "diseases/infectious"
 description: "A decision-oriented index of infectious disease testing in dogs and cats: when antigen beats antibody, how co-infection panels are built, and which pathogen to look for given the clinical sign."
 faq:
