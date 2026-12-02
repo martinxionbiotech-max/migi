@@ -1,7 +1,7 @@
 ---
 title: "Hidden Costs of In-House Veterinary Diagnostics"
 slug: "hidden-costs-veterinary-diagnostics"
-description: "The hidden costs that break the ROI calculation — reagent expiry, QC, calibration, maintenance, training and storage."
+description: "The hidden costs that break the ROI calculation — reagent expiry, QC, calibration, maintenance, training and storage Practical guidance for veterinary teams."
 pubDate: "2026-09"
 author: "Dr. Tang"
 category: "blog"

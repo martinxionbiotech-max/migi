@@ -1,7 +1,7 @@
 ---
 title: "CCV-Ag Canine Coronavirus Antigen Test Kit"
 slug: "migi-dog-canine-coronavirus-antigen-ccv-ag-rapid-quantitative-test-kit"
-description: "Quantitative Canine Coronavirus Antigen (CCV-Ag) fluorescence test for canine — 10–20 min results. ISO9001/GMP."
+description: "Quantitative Canine Coronavirus Antigen (CCV-Ag) fluorescence test for canine — 10–20 min results. ISO9001/GMP For veterinary use on the Migibio FIA680/FIA880."
 category: "canine-feline"
 catNo: "MG-CA-R005"
 image: "/images/migi-dog-canine-coronavirus-antigen-ccv-ag-rapid-quantitative-test-kit.png"

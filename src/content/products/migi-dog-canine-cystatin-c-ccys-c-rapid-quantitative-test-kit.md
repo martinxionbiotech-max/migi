@@ -1,7 +1,7 @@
 ---
 title: "cCys C Canine Cystatin C Test Kit"
 slug: "migi-dog-canine-cystatin-c-ccys-c-rapid-quantitative-test-kit"
-description: "Quantitative Canine Cystatin C (cCys C) fluorescence test for canine — 10–20 min results. ISO9001/GMP."
+description: "Quantitative Canine Cystatin C (cCys C) fluorescence test for canine — 10–20 min results. ISO9001/GMP For veterinary use on the Migibio FIA680/FIA880."
 category: "canine-feline"
 catNo: "MG-CA-R030"
 image: "/images/migi-dog-canine-cystatin-c-ccys-c-rapid-quantitative-test-kit.png"

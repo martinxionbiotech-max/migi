@@ -1,7 +1,7 @@
 ---
 title: "fCys C Feline Cystatin C Test Kit"
 slug: "migi-cat-feline-cystatin-c-fcys-c-rapid-quantitative-test-kit"
-description: "Quantitative Feline Cystatin C (fCys C) fluorescence test for feline — 10–20 min results. ISO9001/GMP."
+description: "Quantitative Feline Cystatin C (fCys C) fluorescence test for feline — 10–20 min results. ISO9001/GMP For veterinary use on the Migibio FIA680/FIA880."
 category: "canine-feline"
 catNo: "MG-CA-R030"
 image: "/images/migi-cat-feline-cystatin-c-fcys-c-rapid-quantitative-test-kit.png"

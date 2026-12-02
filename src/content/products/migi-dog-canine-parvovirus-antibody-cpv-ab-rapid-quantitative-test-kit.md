@@ -1,7 +1,7 @@
 ---
 title: "CPV-Ab Canine Parvovirus Antibody Test Kit"
 slug: "migi-dog-canine-parvovirus-antibody-cpv-ab-rapid-quantitative-test-kit"
-description: "Quantitative Canine Parvovirus Antibody (CPV-Ab) fluorescence test for canine — 10–20 min results. ISO9001/GMP."
+description: "Quantitative Canine Parvovirus Antibody (CPV-Ab) fluorescence test for canine — 10–20 min results. ISO9001/GMP For veterinary use on the Migibio FIA680/FIA880."
 category: "canine-feline"
 catNo: "MG-CA-R009"
 image: "/images/migi-dog-canine-parvovirus-antibody-cpv-ab-rapid-quantitative-test-kit.png"

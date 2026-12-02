@@ -1,7 +1,7 @@
 ---
 title: "Feline Pancreatic Lipase (fPL)"
 slug: "feline-fpl"
-description: "Feline pancreatic lipase immunoreactivity supports diagnosis and monitoring of feline pancreatitis."
+description: "Feline pancreatic lipase immunoreactivity supports diagnosis and monitoring of feline pancreatitis Interpret with the IFU and clinical context."
 species: "feline"
 biomarker: "Pancreatic lipase immunoreactivity (fPL)"
 method: "Fluorescence immunoassay (FICT)"

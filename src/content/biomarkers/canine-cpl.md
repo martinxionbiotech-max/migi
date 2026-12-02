@@ -1,7 +1,7 @@
 ---
 title: "Canine Pancreatic Lipase (cPL)"
 slug: "canine-cpl"
-description: "Canine pancreatic lipase immunoreactivity supports diagnosis and monitoring of canine pancreatitis."
+description: "Canine pancreatic lipase immunoreactivity supports diagnosis and monitoring of canine pancreatitis Interpret with the IFU and clinical context."
 species: "canine"
 biomarker: "Pancreatic lipase immunoreactivity (cPL)"
 method: "Fluorescence immunoassay (FICT)"

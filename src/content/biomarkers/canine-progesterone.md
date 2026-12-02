@@ -1,7 +1,7 @@
 ---
 title: "Canine Progesterone"
 slug: "canine-progesterone"
-description: "Canine progesterone measurement supports ovulation timing and optimal breeding management."
+description: "Canine progesterone measurement supports ovulation timing and optimal breeding management. Quantitative FICT supports ovulation timing and breeding decisions."
 species: "canine"
 biomarker: "Progesterone"
 method: "Fluorescence immunoassay (FICT)"

@@ -1,7 +1,7 @@
 ---
 title: "cCortisol Canine Cortisol Test Kit"
 slug: "migi-dog-canine-cortisol-ccortisol-rapid-quantitative-test-kit"
-description: "Quantitative Canine Cortisol (cCortisol) fluorescence test for canine — 10–20 min results. ISO9001/GMP."
+description: "Quantitative Canine Cortisol (cCortisol) fluorescence test for canine — 10–20 min results. ISO9001/GMP For veterinary use on the Migibio FIA680/FIA880."
 category: "canine-feline"
 catNo: "MG-CA-R018"
 image: "/images/migi-dog-canine-cortisol-ccortisol-rapid-quantitative-test-kit.png"

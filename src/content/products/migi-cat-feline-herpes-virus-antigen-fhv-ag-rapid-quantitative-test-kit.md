@@ -1,7 +1,7 @@
 ---
 title: "FHV-Ag Feline Herpes Virus Antigen Test Kit"
 slug: "migi-cat-feline-herpes-virus-antigen-fhv-ag-rapid-quantitative-test-kit"
-description: "Quantitative Feline Herpes Virus Antigen (FHV-Ag) fluorescence test for feline — 10–20 min results. ISO9001/GMP."
+description: "Quantitative Feline Herpes Virus Antigen (FHV-Ag) fluorescence test for feline — 10–20 min results. For professional veterinary use."
 category: "canine-feline"
 catNo: "MG-CA-R007"
 image: "/images/migi-cat-feline-herpes-virus-antigen-fhv-ag-rapid-quantitative-test-kit.png"

@@ -1,7 +1,7 @@
 ---
 title: "fSAA Feline Serum Amyloid A Test Kit"
 slug: "migi-cat-fsaa-feline-serum-amyloid-a-rapid-quantitative-test"
-description: "Quantitative feline serum amyloid A (fSAA) fluorescence test — inflammation marker, 10–20 min. ISO9001/GMP."
+description: "Quantitative feline serum amyloid A (fSAA) fluorescence test — inflammation marker, 10–20 min. ISO9001/GMP For veterinary use on the Migibio FIA680/FIA880."
 category: "canine-feline"
 catNo: "MG-CA-R002"
 image: "/images/migi-cat-fsaa-feline-serum-amyloid-a-rapid-quantitative-test.png"

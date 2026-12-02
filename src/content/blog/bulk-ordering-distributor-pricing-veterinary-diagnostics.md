@@ -1,7 +1,7 @@
 ---
 title: "Bulk Ordering & Distributor Pricing: How It Works"
 slug: "bulk-ordering-distributor-pricing-veterinary-diagnostics"
-description: "How bulk ordering and distributor pricing work: MOQ, tiers, cost structure, margin math and cash-flow terms."
+description: "How bulk ordering and distributor pricing work: MOQ, tiers, cost structure, margin math and cash-flow terms Practical guidance for veterinary teams."
 pubDate: "2026-08"
 author: "Dr. Tang"
 category: "blog"

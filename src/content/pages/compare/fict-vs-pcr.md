@@ -1,7 +1,7 @@
 ---
 title: "FICT vs PCR: Detecting the Protein or Detecting the Genome"
 slug: "compare/fict-vs-pcr"
-description: "Antigen tests and nucleic-acid tests answer different questions with different windows and different failure modes. Where PCR is irreplaceable, where a point-of-care antigen result is faster and sufficient, and how to use them together."
+description: "Antigen tests and PCR answer different questions with different windows and failure modes; this comparison explains where each test is appropriate and how to use them together."
 faq:
   - q: "Is PCR more sensitive than an antigen test?"
     a: "Often, but they measure different things. PCR detects nucleic acid and can be positive before antigen is detectable, and can remain positive after viable virus is gone. Sensitivity comparisons only make sense within a defined window and sample type."

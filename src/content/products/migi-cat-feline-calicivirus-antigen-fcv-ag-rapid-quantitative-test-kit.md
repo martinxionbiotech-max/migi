@@ -1,7 +1,7 @@
 ---
 title: "FCV-Ag Feline Calicivirus Antigen Test Kit"
 slug: "migi-cat-feline-calicivirus-antigen-fcv-ag-rapid-quantitative-test-kit"
-description: "Quantitative Feline Calicivirus Antigen (FCV-Ag) fluorescence test for feline — 10–20 min results. ISO9001/GMP."
+description: "Quantitative Feline Calicivirus Antigen (FCV-Ag) fluorescence test for feline — 10–20 min results. ISO9001/GMP For veterinary use on the Migibio FIA680/FIA880."
 category: "canine-feline"
 catNo: "MG-CA-R008"
 image: "/images/migi-cat-feline-calicivirus-antigen-fcv-ag-rapid-quantitative-test-kit.png"

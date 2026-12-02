@@ -2,7 +2,7 @@
 title: "Canine Coronavirus (CCV): Diagnosis & Testing"
 slug: "canine-coronavirus"
 species: "canine"
-clinicalContext: "Canine coronavirus (CCV) is an enteric infection most relevant in puppies or when co-infections are suspected. Quantitative CCV antigen detection supports confirmation of active enteric CCV infection. Point-of-care testing can help identify the pathogen quickly and guide isolation or supportive care."
+clinicalContext: "Canine coronavirus is an enteric infection most relevant in puppies or co-infections; quantitative CCV antigen detection supports confirmation of active infection. Quantitative CCV antigen detection supports confirmation of active enteric CCV infection. Point-of-care testing can help identify the pathogen quickly and guide isolation or supportive care."
 biomarkers: ["canine-ccv"]
 relatedProducts: ["migi-dog-canine-coronavirus-antigen-ccv-ag-rapid-quantitative-test-kit"]
 relatedBlogs: ["canine-infectious-disease-testing-guide", "canine-feline-antigen-vs-antibody-testing"]

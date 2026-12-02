@@ -1,7 +1,7 @@
 ---
 title: "cTT4 Canine Total Thyroxine Test Kit"
 slug: "migi-dog-canine-total-thyroxine-ctt4-rapid-quantitative-test-kit"
-description: "Quantitative canine total thyroxine (cTT4) fluorescence test — thyroid screening, 10–20 min. ISO9001/GMP."
+description: "Quantitative canine total thyroxine (cTT4) fluorescence test — thyroid screening, 10–20 min. ISO9001/GMP For veterinary use on the Migibio FIA680/FIA880."
 category: "canine-feline"
 catNo: "MG-CA-R016"
 image: "/images/migi-dog-canine-total-thyroxine-ctt4-rapid-quantitative-test-kit.png"

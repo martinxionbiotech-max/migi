@@ -1,7 +1,7 @@
 ---
 title: "Feline Leukemia Virus (FeLV)"
 slug: "feline-felv"
-description: "Feline leukemia virus antigen testing supports identification of FeLV infection, including asymptomatic carriers."
+description: "Feline leukemia virus antigen testing supports identification of FeLV infection, including asymptomatic carriers Interpret with the IFU and clinical context."
 species: "feline"
 biomarker: "Feline leukemia virus antigen"
 method: "Fluorescence immunoassay (FICT)"

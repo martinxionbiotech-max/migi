@@ -1,7 +1,7 @@
 ---
 title: "Feline FPV/FHV/FCV Antibody Triple Test Kit"
 slug: "migi-cat-feline-fpv-fhv-fcv-ab-rapid-quantitative-test-kit"
-description: "Quantitative feline FPV/FHV/FCV antibody combo — 3 viruses in 1 panel, 10–20 min results. ISO9001/GMP."
+description: "Quantitative feline FPV/FHV/FCV antibody combo — 3 viruses in 1 panel, 10–20 min results. ISO9001/GMP For veterinary use on the Migibio FIA680/FIA880."
 category: "canine-feline"
 catNo: "MG-CA-R033"
 image: "/images/migi-cat-feline-fpv-fhv-fcv-ab-rapid-quantitative-test-kit.png"

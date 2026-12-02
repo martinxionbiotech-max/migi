@@ -1,7 +1,7 @@
 ---
 title: "CAV-Ab Canine Adenovirus Antibody Test Kit"
 slug: "migi-dog-canine-adenovirus-antibody-cav-ab-rapid-quantitative-test-kit"
-description: "Quantitative Canine Adenovirus Antibody (CAV-Ab) fluorescence test for canine — 10–20 min results. ISO9001/GMP."
+description: "Quantitative Canine Adenovirus Antibody (CAV-Ab) fluorescence test for canine — 10–20 min results. ISO9001/GMP For veterinary use on the Migibio FIA680/FIA880."
 category: "canine-feline"
 catNo: "MG-CA-R022"
 image: "/images/migi-dog-canine-adenovirus-antibody-cav-ab-rapid-quantitative-test-kit.png"

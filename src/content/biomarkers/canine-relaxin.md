@@ -1,7 +1,7 @@
 ---
 title: "Canine Relaxin"
 slug: "canine-relaxin"
-description: "Canine relaxin measurement supports early pregnancy confirmation after implantation."
+description: "Canine relaxin measurement supports early pregnancy confirmation after implantation Quantitative FICT results require the current IFU and clinical context."
 species: "canine"
 biomarker: "Relaxin"
 method: "Fluorescence immunoassay (FICT)"

@@ -1,7 +1,7 @@
 ---
 title: "The Hook Effect: Why a Very Sick Animal Can Test Negative"
 slug: "technology/hook-effect"
-description: "Antigen excess in sandwich immunoassays produces falsely low or negative results at very high analyte concentrations. How to detect it, which assays are at risk, and the dilution protocol that resolves it."
+description: "Antigen excess in sandwich immunoassays can produce falsely low or negative results at very high analyte concentrations; this guide explains detection, risk and dilution."
 faq:
   - q: "What causes the hook effect?"
     a: "In a sandwich immunoassay, extremely high antigen concentrations saturate both the capture and detection antibodies independently, so fewer sandwich complexes form than at moderate concentrations. The signal falls, and a severely affected animal can be reported as low or negative."

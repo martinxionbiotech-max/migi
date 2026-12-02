@@ -1,7 +1,7 @@
 ---
 title: "cProgesterone Canine Progesterone Test Kit"
 slug: "migi-dog-canine-progesterone-cprogesterone-rapid-quantitative-test-kit"
-description: "Quantitative Canine Progesterone (cProgesterone) fluorescence test for canine — 10–20 min results. ISO9001/GMP."
+description: "Quantitative Canine Progesterone (cProgesterone) fluorescence test for canine — 10–20 min results. ISO9001/GMP For veterinary use on the Migibio FIA680/FIA880."
 category: "canine-feline"
 catNo: "MG-CA-R020"
 image: "/images/migi-dog-canine-progesterone-cprogesterone-rapid-quantitative-test-kit.png"

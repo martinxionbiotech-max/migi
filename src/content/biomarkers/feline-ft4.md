@@ -1,7 +1,7 @@
 ---
 title: "Feline Total Thyroxine (fT4)"
 slug: "feline-ft4"
-description: "Feline total T4 measurement is a primary screening aid for feline hyperthyroidism."
+description: "Feline total T4 measurement is a primary screening aid for feline hyperthyroidism Quantitative FICT results require the current IFU and clinical context."
 species: "feline"
 biomarker: "Total thyroxine (fT4)"
 method: "Fluorescence immunoassay (FICT)"

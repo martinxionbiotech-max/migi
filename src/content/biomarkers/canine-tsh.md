@@ -1,7 +1,7 @@
 ---
 title: "Canine Thyroid-Stimulating Hormone (TSH)"
 slug: "canine-tsh"
-description: "Canine TSH measurement, combined with total T4, supports assessment of thyroid function in dogs."
+description: "Canine TSH measurement, combined with total T4, supports assessment of thyroid function in dogs Interpret with the IFU and clinical context."
 species: "canine"
 biomarker: "Thyroid-stimulating hormone (TSH)"
 method: "Fluorescence immunoassay (FICT)"

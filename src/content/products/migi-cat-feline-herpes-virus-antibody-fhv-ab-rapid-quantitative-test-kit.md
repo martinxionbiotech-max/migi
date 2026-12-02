@@ -1,7 +1,7 @@
 ---
 title: "FHV-Ab Feline Herpes Virus Antibody Test Kit"
 slug: "migi-cat-feline-herpes-virus-antibody-fhv-ab-rapid-quantitative-test-kit"
-description: "Quantitative Feline Herpes Virus Antibody (FHV-Ab) fluorescence test for feline — 10–20 min results. ISO9001/GMP."
+description: "Quantitative Feline Herpes Virus Antibody (FHV-Ab) fluorescence test for feline — 10–20 min results. For professional veterinary use."
 category: "canine-feline"
 catNo: "MG-CA-R012"
 image: "/images/migi-cat-feline-herpes-virus-antibody-fhv-ab-rapid-quantitative-test-kit.png"

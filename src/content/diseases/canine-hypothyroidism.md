@@ -2,7 +2,7 @@
 title: "Canine Hypothyroidism (TSH/tT4)"
 slug: "canine-hypothyroidism"
 species: "canine"
-clinicalContext: "Canine hypothyroidism is a common endocrine disorder in which thyroid hormone production is inadequate. Total thyroxine (tT4) and thyroid-stimulating hormone (TSH) are used together to assess thyroid function; low tT4 with elevated TSH suggests primary hypothyroidism. Point-of-care quantitative testing supports screening and serial monitoring, but interpretation must account for medications and non-thyroidal illness."
+clinicalContext: "Canine hypothyroidism is a common endocrine disorder where thyroid hormone production is inadequate; total T4 and TSH assess thyroid function. Total thyroxine (tT4) and thyroid-stimulating hormone (TSH) are used together to assess thyroid function; low tT4 with elevated TSH suggests primary hypothyroidism. Point-of-care quantitative testing supports screening and serial monitoring, but interpretation must account for medications and non-thyroidal illness."
 biomarkers: ["canine-tsh", "canine-tt4"]
 relatedProducts: ["migi-dog-canine-thyroid-stimulating-hormone-ctsh-rapid-quantitative-test-kit", "migi-dog-canine-total-thyroxine-ctt4-rapid-quantitative-test-kit"]
 relatedBlogs: ["feline-tt4-tsh-thyroid-testing"]

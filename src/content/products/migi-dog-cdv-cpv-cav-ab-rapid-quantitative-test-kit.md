@@ -1,7 +1,7 @@
 ---
 title: "Canine CDV/CPV/CAV Antibody Combo Test Kit"
 slug: "migi-dog-cdv-cpv-cav-ab-rapid-quantitative-test-kit"
-description: "Quantitative canine CDV/CPV/CAV antibody combo — 3 viruses in 1 panel, 10–20 min. ISO9001/GMP."
+description: "Quantitative canine CDV/CPV/CAV antibody combo — 3 viruses in 1 panel, 10–20 min. ISO9001/GMP For professional veterinary use on the Migibio FIA680/FIA880."
 category: "canine-feline"
 catNo: "MG-CA-R032"
 image: "/images/migi-dog-cdv-cpv-cav-ab-rapid-quantitative-test-kit.png"

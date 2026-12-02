@@ -1,7 +1,7 @@
 ---
 title: "Canine Toxoplasma gondii Antibody"
 slug: "canine-toxoplasma"
-description: "Canine Toxoplasma gondii antibody measurement indicates exposure and supports assessment of infection status in dogs."
+description: "Canine Toxoplasma gondii antibody measurement indicates exposure and supports infection assessment; quantitative FICT results require the current IFU and clinical context."
 species: "canine"
 biomarker: "Toxoplasma gondii antibody"
 method: "Fluorescence immunoassay (FICT)"

@@ -1,7 +1,7 @@
 ---
 title: "FCV-Ab Feline Calicivirus Antibody Test Kit"
 slug: "migibio-cat-feline-calicivirus-antibody-fcv-ab-rapid-quantitative-test-kit"
-description: "Quantitative feline calicivirus antibody (FCV-Ab) fluorescence test — 10–20 min results. ISO9001/GMP."
+description: "Quantitative feline calicivirus antibody (FCV-Ab) fluorescence test — 10–20 min results. ISO9001/GMP For veterinary use on the Migibio FIA680/FIA880."
 category: "canine-feline"
 catNo: "MG-CA-R013"
 image: "/images/migibio-cat-feline-calicivirus-antibody-fcv-ab-rapid-quantitative-test-kit.png"

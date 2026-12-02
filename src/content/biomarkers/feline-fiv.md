@@ -1,7 +1,7 @@
 ---
 title: "Feline Immunodeficiency Virus (FIV)"
 slug: "feline-fiv"
-description: "Feline immunodeficiency virus antibody testing supports screening for and monitoring lifelong FIV infection in cats."
+description: "Feline immunodeficiency virus antibody testing supports screening and monitoring of lifelong FIV infection; interpret quantitative FICT results with the current IFU."
 species: "feline"
 biomarker: "Feline immunodeficiency virus antibody"
 method: "Fluorescence immunoassay (FICT)"
