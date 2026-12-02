@@ -1,7 +1,7 @@
 ---
 title: "Canine Adenovirus (CAV)"
 slug: "canine-cav"
-description: "Canine adenovirus antibody measurement supports assessment of vaccine-induced immunity against infectious canine hepatitis and respiratory disease."
+description: "Canine adenovirus antibody measurement supports assessment of vaccine-induced immunity against infectious canine hepatitis and respiratory disease in dogs."
 species: "canine"
 biomarker: "Canine adenovirus antibody"
 method: "Fluorescence immunoassay (FICT)"
