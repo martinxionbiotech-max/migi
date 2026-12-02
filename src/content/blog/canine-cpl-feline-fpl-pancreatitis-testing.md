@@ -1,7 +1,7 @@
 ---
 title: "cPL and fPL Pancreatitis Tests: Reading the Grey Zone"
 slug: "canine-cpl-feline-fpl-pancreatitis-testing"
-description: "cPL (>400 µg/L in dogs) and fPL (≥5.4 µg/L in cats) catch pancreatitis behind vague signs. Here are the cut-offs and the grey zone."
+description: "cPL (>400 µg/L in dogs) and fPL (≥5.4 µg/L in cats) catch pancreatitis behind vague signs. Here are the cut-offs and the grey zone. For veterinary care."
 pubDate: "2026-08"
 author: "Dr. Tang"
 dateModified: "2026-08-29"

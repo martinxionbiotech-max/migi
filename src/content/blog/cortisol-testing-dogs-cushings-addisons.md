@@ -1,7 +1,7 @@
 ---
 title: "Dog Cortisol Tests: Cushing's, Addison's and Dynamic Testing"
 slug: "cortisol-testing-dogs-cushings-addisons"
-description: "A single resting cortisol can't diagnose Cushing's — you need a dynamic test. Here's ACTH stimulation, LDDST, and same-day workup value."
+description: "A single resting cortisol can't diagnose Cushing's — you need a dynamic test. Here's ACTH stimulation, LDDST, and same-day workup value. For veterinary care."
 pubDate: "2026-08"
 author: "Dr. Tang"
 dateModified: "2026-08-29"

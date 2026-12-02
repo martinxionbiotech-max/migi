@@ -1,7 +1,7 @@
 ---
 title: "Canine Leishmania Antibody"
 slug: "canine-leishmania"
-description: "Canine Leishmania antibody measurement supports diagnosis and monitoring of canine leishmaniasis in endemic or travel-exposed dogs."
+description: "Canine Leishmania antibody measurement supports diagnosis and monitoring of canine leishmaniasis in endemic or travel-exposed dogs. For veterinary care."
 species: "canine"
 biomarker: "Leishmania antibody"
 method: "Fluorescence immunoassay (FICT)"

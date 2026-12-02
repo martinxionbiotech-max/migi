@@ -1,7 +1,7 @@
 ---
 title: "Dog Pregnancy Tests: Relaxin and Progesterone Explained"
 slug: "what-is-a-canine-pregnancy-test-best-testing-for-your-dog-breeding"
-description: "Progesterone times ovulation; relaxin confirms pregnancy from ~day 21–28. Here's the cut-off table breeders use and why strips fall short."
+description: "Progesterone times ovulation; relaxin confirms pregnancy from ~day 21–28. Here's the cut-off table breeders use and why strips fall short. For veterinary care."
 pubDate: "2026-09-05"
 author: "Dr. Tang"
 category: "blog"

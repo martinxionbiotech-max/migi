@@ -1,7 +1,7 @@
 ---
 title: "Thyroid Testing in Dogs and Cats: T4 and TSH Explained"
 slug: "feline-tt4-tsh-thyroid-testing"
-description: "A guide to thyroid testing in dogs and cats: total T4 and TSH ranges, hyperthyroidism in cats, hypothyroidism in dogs, and monitoring."
+description: "A guide to thyroid testing in dogs and cats: total T4 and TSH ranges, hyperthyroidism in cats, hypothyroidism in dogs, and monitoring. For veterinary care."
 pubDate: "2026-08"
 author: "Dr. Tang"
 dateModified: "2026-08-29"

@@ -1,7 +1,7 @@
 ---
 title: "Distemper Tests for Dogs: Antigen vs Antibody Results"
 slug: "canine-distemper-testing-guide"
-description: "Distemper mimics kennel cough early and neurological disease late. Here's antigen vs antibody testing and why early detection matters."
+description: "Distemper mimics kennel cough early and neurological disease late. Here's antigen vs antibody testing and why early detection matters. For veterinary care."
 pubDate: "2026-09-05"
 author: "Dr. Tang"
 category: "blog"

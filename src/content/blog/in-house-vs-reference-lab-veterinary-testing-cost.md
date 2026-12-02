@@ -1,7 +1,7 @@
 ---
 title: "In-House vs Reference Lab Testing: Cost and Revenue"
 slug: "in-house-vs-reference-lab-veterinary-testing-cost"
-description: "A comparison of in-house veterinary testing versus reference labs — turnaround, cost per test, revenue capture and when each makes sense."
+description: "A comparison of in-house veterinary testing versus reference labs — turnaround, cost per test, revenue capture and when each makes sense. For veterinary care."
 pubDate: "2026-09"
 author: "Dr. Tang"
 category: "blog"

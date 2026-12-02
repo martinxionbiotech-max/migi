@@ -1,7 +1,7 @@
 ---
 title: "How to Read Quantitative Veterinary Test Results"
 slug: "reading-quantitative-test-results"
-description: "A guide to interpreting quantitative test results — reference ranges, cut-offs, equivocal zones, CV and limit of detection."
+description: "A guide to interpreting quantitative test results — reference ranges, cut-offs, equivocal zones, CV and limit of detection. For veterinary care."
 pubDate: "2026-09"
 author: "Dr. Tang"
 category: "blog"

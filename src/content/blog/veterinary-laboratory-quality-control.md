@@ -1,7 +1,7 @@
 ---
 title: "Veterinary Laboratory Quality Control: Two Pillars"
 slug: "veterinary-laboratory-quality-control"
-description: "A guide to QC in veterinary point-of-care testing: internal vs external QC, calibration, storage, operator training, ISO9001 and GMP."
+description: "A guide to QC in veterinary point-of-care testing: internal vs external QC, calibration, storage, operator training, ISO9001 and GMP. For veterinary care."
 pubDate: "2025-05"
 author: "Dr. Tang"
 category: "core-technology"

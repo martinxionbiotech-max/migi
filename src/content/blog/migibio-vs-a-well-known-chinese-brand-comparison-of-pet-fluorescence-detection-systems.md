@@ -1,7 +1,7 @@
 ---
 title: "Migibio vs a Well-Known Chinese Brand: FIA Compared"
 slug: "migibio-vs-a-well-known-chinese-brand-comparison-of-pet-fluorescence-detection-systems"
-description: "A head-to-head comparison of Migibio and a well-known Chinese brand across reagent menu, storage, preprocessing, software and channels."
+description: "A head-to-head comparison of Migibio and a well-known Chinese brand across reagent menu, storage, preprocessing, software and channels. For veterinary care."
 pubDate: "2026-08"
 author: "Dr. Tang"
 category: "core-technology"

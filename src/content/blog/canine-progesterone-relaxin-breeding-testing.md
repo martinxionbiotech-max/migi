@@ -1,7 +1,7 @@
 ---
 title: "Dog Breeding Tests: Progesterone and Relaxin Step by Step"
 slug: "canine-progesterone-relaxin-breeding-testing"
-description: "The breeder's protocol: test progesterone every 1–2 days, breed at 8–15 ng/mL, then confirm with relaxin around day 28–30."
+description: "The breeder's protocol: test progesterone every 1–2 days, breed at 8–15 ng/mL, then confirm with relaxin around day 28–30. For veterinary care."
 pubDate: "2026-09-05"
 author: "Dr. Tang"
 category: "blog"

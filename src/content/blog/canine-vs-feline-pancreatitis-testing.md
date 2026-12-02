@@ -1,7 +1,7 @@
 ---
 title: "Canine vs Feline Pancreatitis: Why the Tests Differ"
 slug: "canine-vs-feline-pancreatitis-testing"
-description: "Dog pancreatitis announces itself with vomiting; cat pancreatitis hides. That's why dogs test with cPL and cats with fPL."
+description: "Dog pancreatitis announces itself with vomiting; cat pancreatitis hides. That's why dogs test with cPL and cats with fPL. For veterinary care."
 pubDate: "2026-09-05"
 author: "Dr. Tang"
 dateModified: "2026-09-05"

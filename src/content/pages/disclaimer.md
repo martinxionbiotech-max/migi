@@ -1,7 +1,7 @@
 ---
 title: "Disclaimer and Intended Use"
 slug: "disclaimer"
-description: "Intended use, limitations and legal notices for Migibio veterinary diagnostic products and for the information published on migibio.net."
+description: "Intended use, limitations and legal notices for Migibio veterinary diagnostic products and for the information published on migibio.net. For veterinary care."
 faq: [{"q": "Can Migibio test kits be used on human samples?", "a": "No. Migibio analyzers and reagent kits are intended for veterinary (animal) use only. They are not validated, labelled or intended for human diagnosis, treatment or screening, and must not be used on human samples."}, {"q": "Does the information on this website replace veterinary advice?", "a": "No. The articles and data on migibio.net are published for veterinary professionals as general technical information. They are not veterinary advice for a specific patient and do not create a veterinarian-client relationship. Diagnosis and treatment decisions remain with the attending veterinarian, based on the clinical picture and the product's Instructions for Use."}]
 ---
 

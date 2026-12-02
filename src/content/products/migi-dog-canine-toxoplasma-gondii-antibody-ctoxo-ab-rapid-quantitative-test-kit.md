@@ -1,7 +1,7 @@
 ---
 title: "cTOXO-Ab Canine Toxoplasma Gondii Antibody Test Kit"
 slug: "migi-dog-canine-toxoplasma-gondii-antibody-ctoxo-ab-rapid-quantitative-test-kit"
-description: "Quantitative Canine Toxoplasma Gondii Antibody (cTOXO-Ab) fluorescence test for canine — 10–20 min results. ISO9001/GMP."
+description: "Quantitative Canine Toxoplasma Gondii Antibody (cTOXO-Ab) fluorescence test for canine — 10–20 min results. ISO9001/GMP. For veterinary use."
 category: "canine-feline"
 catNo: "MG-CA-R026"
 image: "/images/migi-dog-canine-toxoplasma-gondii-antibody-ctoxo-ab-rapid-quantitative-test-kit.png"

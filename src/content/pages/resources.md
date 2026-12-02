@@ -1,7 +1,7 @@
 ---
 title: "Resources: IFU, Certificates & Validation"
 slug: "resources"
-description: "Migibio resource library: IFU, certificates of analysis, validation summaries and quality documents, plus what is available on request."
+description: "Migibio resource library: IFU, certificates of analysis, validation summaries and quality documents, plus what is available on request. For veterinary care."
 faq:
   - q: "Can I download an IFU directly from this site?"
     a: "Not yet. Electronic copies of current instructions for use are available on request from technical support while the document library is being published. Always confirm the version and effective date of any IFU you receive."

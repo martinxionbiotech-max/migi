@@ -1,7 +1,7 @@
 ---
 title: "Progesterone vs Relaxin vs Ultrasound for Breeding"
 slug: "progesterone-vs-relaxin-vs-ultrasound"
-description: "A comparison of progesterone, relaxin and ultrasound for canine breeding — what each answers, when to use it, and how to combine them."
+description: "A comparison of progesterone, relaxin and ultrasound for canine breeding — what each answers, when to use it, and how to combine them. For veterinary care."
 pubDate: "2026-09"
 author: "Dr. Tang"
 category: "blog"

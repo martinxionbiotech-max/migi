@@ -1,7 +1,7 @@
 ---
 title: "FIA vs CLIA: Which Fits Your Clinic"
 slug: "fluorescence-immunoassay-vs-chemiluminescence"
-description: "CLIA is more sensitive but 4–6× the price and lab-bound; FIA is the POCT workhorse. Here is the honest sensitivity-vs-cost trade-off."
+description: "CLIA is more sensitive but 4–6× the price and lab-bound; FIA is the POCT workhorse. Here is the honest sensitivity-vs-cost trade-off. For veterinary care."
 pubDate: "2026-09-05"
 author: "Dr. Tang"
 dateModified: "2026-09-05"

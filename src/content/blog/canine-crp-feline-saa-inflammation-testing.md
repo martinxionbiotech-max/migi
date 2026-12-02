@@ -1,7 +1,7 @@
 ---
 title: "CRP and SAA: Grading Inflammation in Dogs and Cats"
 slug: "canine-crp-feline-saa-inflammation-testing"
-description: "A guide to CRP (dogs) and SAA (cats): reference ranges, grading inflammation, and why serial monitoring beats single values."
+description: "A guide to CRP (dogs) and SAA (cats): reference ranges, grading inflammation, and why serial monitoring beats single values. For veterinary care."
 pubDate: "2026-08"
 author: "Dr. Tang"
 dateModified: "2026-08-29"

@@ -2,7 +2,7 @@
 title: "Feline Immunodeficiency (FIV)"
 slug: "feline-immunodeficiency"
 species: "feline"
-clinicalContext: "Feline immunodeficiency virus (FIV) is a retrovirus that can cause immune suppression and is spread mainly through bite wounds. FIV antibody testing supports screening for and monitoring lifelong infection status. Point-of-care quantitative testing provides an objective antibody result for retrovirus screening in at-risk or newly acquired cats."
+clinicalContext: "Feline immunodeficiency virus (FIV) is a retrovirus spread mainly by bite wounds; antibody testing supports diagnosis and long-term monitoring. FIV antibody testing supports screening for and monitoring lifelong infection status. Point-of-care quantitative testing provides an objective antibody result for retrovirus screening in at-risk or newly acquired cats."
 biomarkers: ["feline-fiv"]
 relatedProducts: ["migi-cat-feline-immunodeficiency-virus-antibody-fiv-ab-rapid-quantitative-test-kit"]
 relatedBlogs: ["what-is-the-feline-leukemia-fiv-test", "feline-infectious-disease-testing-guide"]

@@ -2,7 +2,7 @@
 title: "Canine Toxoplasmosis"
 slug: "canine-toxoplasmosis"
 species: "canine"
-clinicalContext: "Canine toxoplasmosis is caused by Toxoplasma gondii and may be assessed in dogs with compatible clinical signs or relevant risk factors. Toxoplasma antibody measurement indicates exposure and supports assessment of infection status. Point-of-care quantitative testing can provide an objective antibody result for clinical interpretation."
+clinicalContext: "Canine toxoplasmosis is caused by Toxoplasma gondii and may be considered in dogs with compatible signs, relevant exposure risk, or immunosuppression. Toxoplasma antibody measurement indicates exposure and supports assessment of infection status. Point-of-care quantitative testing can provide an objective antibody result for clinical interpretation."
 biomarkers: ["canine-toxoplasma"]
 relatedProducts: ["migi-dog-canine-toxoplasma-gondii-antibody-ctoxo-ab-rapid-quantitative-test-kit"]
 relatedBlogs: ["canine-infectious-disease-testing-guide", "canine-feline-antigen-vs-antibody-testing"]

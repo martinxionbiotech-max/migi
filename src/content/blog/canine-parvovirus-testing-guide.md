@@ -1,7 +1,7 @@
 ---
 title: "Parvo Testing in Dogs: Speed, Sensitivity, Outbreak Control"
 slug: "canine-parvovirus-testing-guide"
-description: "Parvo kills 91% of untreated puppies but 90% survive with fast treatment. Here's antigen vs antibody and the vaccine false-positive window."
+description: "Parvo kills 91% of untreated puppies but 90% survive with fast treatment. Here's antigen vs antibody and the vaccine false-positive window. For veterinary care."
 pubDate: "2026-09-05"
 author: "Dr. Tang"
 category: "blog"

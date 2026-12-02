@@ -1,7 +1,7 @@
 ---
 title: "CDV-Ab Canine Distemper Virus Antibody Test Kit"
 slug: "migi-dog-canine-distemper-virus-antibody-cdv-ab-rapid-quantitative-test-kit"
-description: "Quantitative Canine Distemper Virus Antibody (CDV-Ab) fluorescence test for canine — 10–20 min results. For professional veterinary use."
+description: "Quantitative Canine Distemper Virus Antibody (CDV-Ab) fluorescence test for canine — 10–20 min results. For professional veterinary use. For veterinary use."
 category: "canine-feline"
 catNo: "MG-CA-R010"
 image: "/images/migi-dog-canine-distemper-virus-antibody-cdv-ab-rapid-quantitative-test-kit.png"

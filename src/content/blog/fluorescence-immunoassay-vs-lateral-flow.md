@@ -1,7 +1,7 @@
 ---
 title: "Fluorescence Immunoassay vs Lateral Flow: Why It Matters"
 slug: "fluorescence-immunoassay-vs-lateral-flow"
-description: "A technical comparison of fluorescence immunoassay and colloidal gold lateral flow — sensitivity, quantification, trends and practice fit."
+description: "A technical comparison of fluorescence immunoassay and colloidal gold lateral flow — sensitivity, quantification, trends and practice fit. For veterinary care."
 pubDate: "2026-09"
 author: "Dr. Tang"
 category: "blog"

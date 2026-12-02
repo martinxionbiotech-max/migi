@@ -1,7 +1,7 @@
 ---
 title: "Cat Infectious Disease Testing: What One Panel Can Catch"
 slug: "feline-infectious-disease-testing-guide"
-description: "A guide to feline infectious disease testing: FPV, FHV-1, FCV, FCoV, FeLV and FIV — when to test and how to interpret results."
+description: "A guide to feline infectious disease testing: FPV, FHV-1, FCV, FCoV, FeLV and FIV — when to test and how to interpret results. For veterinary care."
 pubDate: "2025-04"
 author: "Dr. Tang"
 category: "blog"

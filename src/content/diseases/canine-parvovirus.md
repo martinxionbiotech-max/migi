@@ -2,7 +2,7 @@
 title: "Canine Parvovirus (CPV): Diagnosis & Testing"
 slug: "canine-parvovirus"
 species: "canine"
-clinicalContext: "Canine parvovirus (CPV) is a highly contagious enteric infection most commonly detected by antigen testing on a faecal or rectal swab. Quantitative CPV antigen detection supports rapid confirmation of parvovirus enteritis, while CPV antibody testing supports vaccination monitoring. Point-of-care quantitative testing reports viral load rather than a simple positive/negative result."
+clinicalContext: "Canine parvovirus (CPV) is a highly contagious enteric infection; antigen testing on faeces or a rectal swab supports rapid diagnosis and isolation decisions. Quantitative CPV antigen detection supports rapid confirmation of parvovirus enteritis, while CPV antibody testing supports vaccination monitoring. Point-of-care quantitative testing reports viral load rather than a simple positive/negative result."
 biomarkers: ["canine-cpv"]
 relatedProducts: ["migi-dog-canine-parvovirus-antibody-cpv-ab-rapid-quantitative-test-kit", "migi-dog-cpv-ag-canine-parvovirus-antigen-rapid-quantitative-test", "migi-dog-cdv-cpv-cav-ab-rapid-quantitative-test-kit"]
 relatedBlogs: ["canine-parvovirus-testing-guide", "canine-infectious-disease-testing-guide", "canine-feline-antigen-vs-antibody-testing"]

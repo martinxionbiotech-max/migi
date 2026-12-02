@@ -1,7 +1,7 @@
 ---
 title: "Veterinary IVD Import Rules: CE, FDA and the Country Maze"
 slug: "veterinary-ivd-import-regulations-ce-fda"
-description: "Veterinary devices do NOT need CE marking in the EU — that's a human-IVD rule. But every market differs. Here is the importer's map."
+description: "Veterinary devices do NOT need CE marking in the EU — that's a human-IVD rule. But every market differs. Here is the importer's map. For veterinary care."
 pubDate: "2026-09-05"
 author: "Dr. Tang"
 dateModified: "2026-09-05"

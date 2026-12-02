@@ -1,7 +1,7 @@
 ---
 title: "FPV-Ab Feline Panleukopenia Virus Antibody Test Kit"
 slug: "migi-cat-feline-panleukopenia-virus-antibody-fpv-ab-rapid-quantitative-test"
-description: "Quantitative Feline Panleukopenia Virus Antibody (FPV-Ab) fluorescence test for feline — 10–20 min results. ISO9001/GMP."
+description: "Quantitative Feline Panleukopenia Virus Antibody (FPV-Ab) fluorescence test for feline — 10–20 min results. ISO9001/GMP. For veterinary use."
 category: "canine-feline"
 catNo: "MG-CA-R011"
 image: "/images/migi-cat-feline-panleukopenia-virus-antibody-fpv-ab-rapid-quantitative-test.png"

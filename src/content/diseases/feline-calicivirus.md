@@ -2,7 +2,7 @@
 title: "Feline Calicivirus (FCV): Diagnosis & Testing"
 slug: "feline-calicivirus"
 species: "feline"
-clinicalContext: "Feline calicivirus (FCV) is a major viral cause of feline upper respiratory disease and can also present with oral ulceration. Quantitative FCV antigen testing supports confirmation of active infection, while antibody testing supports assessment of vaccination response or prior exposure. Point-of-care testing can identify the current pathogen quickly and support infection-control decisions in multi-cat environments."
+clinicalContext: "Feline calicivirus (FCV) causes upper respiratory signs and oral ulcers; antigen and antibody testing help confirm active infection and vaccination response. Quantitative FCV antigen testing supports confirmation of active infection, while antibody testing supports assessment of vaccination response or prior exposure. Point-of-care testing can identify the current pathogen quickly and support infection-control decisions in multi-cat environments."
 biomarkers: ["feline-fcv"]
 relatedProducts: ["migi-cat-feline-calicivirus-antigen-fcv-ag-rapid-quantitative-test-kit", "migibio-cat-feline-calicivirus-antibody-fcv-ab-rapid-quantitative-test-kit", "migi-cat-feline-fpv-fhv-fcv-ab-rapid-quantitative-test-kit"]
 relatedBlogs: ["feline-calicivirus-herpesvirus-testing", "feline-infectious-disease-testing-guide", "a-feline-triple-test-one-simple-step-to-check-for-three-common-viruses"]

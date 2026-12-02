@@ -1,7 +1,7 @@
 ---
 title: "The Real Cost of In-House Veterinary Diagnostics"
 slug: "in-house-veterinary-diagnostics-roi-guide"
-description: "A guide to the true cost of in-house diagnostics — analyzer cost, reagents, cost per test, hidden costs, and how to calculate ROI."
+description: "A guide to the true cost of in-house diagnostics — analyzer cost, reagents, cost per test, hidden costs, and how to calculate ROI. For veterinary care."
 pubDate: "2026-09"
 author: "Dr. Tang"
 category: "blog"

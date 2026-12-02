@@ -1,7 +1,7 @@
 ---
 title: "Canine Total Thyroxine (tT4)"
 slug: "canine-tt4"
-description: "Canine total T4 measurement is used as part of thyroid function assessment; results should be interpreted with TSH and clinical signs."
+description: "Canine total T4 measurement is used as part of thyroid function assessment; results should be interpreted with TSH and clinical signs. For veterinary care."
 species: "canine"
 biomarker: "Total thyroxine (tT4)"
 method: "Fluorescence immunoassay (FICT)"

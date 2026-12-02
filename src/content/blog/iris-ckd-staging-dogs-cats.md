@@ -1,7 +1,7 @@
 ---
 title: "IRIS CKD Staging in Dogs and Cats: The 4-Stage System"
 slug: "iris-ckd-staging-dogs-cats"
-description: "IRIS stages CKD 1–4 by creatinine and SDMA, then substages by UPC and blood pressure. Here are the exact thresholds and how to apply them."
+description: "IRIS stages CKD 1–4 by creatinine and SDMA, then substages by UPC and blood pressure. Here are the exact thresholds and how to apply them. For veterinary care."
 pubDate: "2026-09-05"
 author: "Dr. Tang"
 dateModified: "2026-09-05"

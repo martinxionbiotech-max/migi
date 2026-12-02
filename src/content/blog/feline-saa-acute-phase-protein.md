@@ -1,7 +1,7 @@
 ---
 title: "Feline SAA: The Cat's Acute-Phase Protein"
 slug: "feline-saa-acute-phase-protein"
-description: "Cats don't answer to CRP the way dogs do — serum amyloid A is the feline acute-phase protein, and it swings harder. Here is how to use it."
+description: "Cats don't answer to CRP the way dogs do — serum amyloid A is the feline acute-phase protein, and it swings harder. Here is how to use it. For veterinary care."
 pubDate: "2026-09-05"
 author: "Dr. Tang"
 dateModified: "2026-09-05"

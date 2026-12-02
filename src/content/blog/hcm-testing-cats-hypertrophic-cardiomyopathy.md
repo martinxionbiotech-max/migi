@@ -1,7 +1,7 @@
 ---
 title: "HCM in Cats: Testing Hypertrophic Cardiomyopathy"
 slug: "hcm-testing-cats-hypertrophic-cardiomyopathy"
-description: "HCM affects ~15% of cats — but many have no murmur, and a negative gene test doesn't clear them. Here is how to screen, test and stage it."
+description: "HCM affects ~15% of cats — but many have no murmur, and a negative gene test doesn't clear them. Here is how to screen, test and stage it. For veterinary care."
 pubDate: "2026-09-05"
 author: "Dr. Tang"
 dateModified: "2026-09-05"

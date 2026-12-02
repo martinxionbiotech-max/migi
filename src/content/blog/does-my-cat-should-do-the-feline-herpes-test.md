@@ -1,7 +1,7 @@
 ---
 title: "Feline Herpes (FHV-1): Why It Recurs and What Testing Shows"
 slug: "does-my-cat-should-do-the-feline-herpes-test"
-description: "Feline herpesvirus infects most cats and then stays for life, flaring under stress. Here's what antigen vs antibody testing shows."
+description: "Feline herpesvirus infects most cats and then stays for life, flaring under stress. Here's what antigen vs antibody testing shows. For veterinary care."
 pubDate: "2026-09-05"
 author: "Dr. Tang"
 category: "blog"

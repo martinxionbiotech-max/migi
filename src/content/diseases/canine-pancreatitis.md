@@ -2,7 +2,7 @@
 title: "Canine Pancreatitis (cPL)"
 slug: "canine-pancreatitis"
 species: "canine"
-clinicalContext: "Canine pancreatitis is inflammation of the pancreas that can be difficult to distinguish from other acute gastrointestinal disease. Canine pancreatic lipase immunoreactivity (cPL) is a species-specific test that supports diagnosis and monitoring. Point-of-care quantitative testing can return a cPL result during the same visit, supporting faster clinical decisions."
+clinicalContext: "Canine pancreatitis causes acute gastrointestinal signs that overlap with many other diseases; cPL testing supports diagnosis and monitoring. Canine pancreatic lipase immunoreactivity (cPL) is a species-specific test that supports diagnosis and monitoring. Point-of-care quantitative testing can return a cPL result during the same visit, supporting faster clinical decisions."
 biomarkers: ["canine-cpl"]
 relatedProducts: ["migi-dog-canine-pancreatic-lipase-cpl-rapid-quantitative-test-kit"]
 relatedBlogs: ["canine-cpl-feline-fpl-pancreatitis-testing"]

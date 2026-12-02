@@ -2,7 +2,7 @@
 title: "Canine Distemper (CDV)"
 slug: "canine-distemper"
 species: "canine"
-clinicalContext: "Canine distemper virus (CDV) is a multisystemic infection that can present with respiratory, gastrointestinal, or neurological signs. Quantitative CDV antigen testing supports confirmation of active infection, while CDV antibody testing supports assessment of vaccine-induced immunity. Point-of-care quantitative testing is valuable because it reports viral antigen concentration rather than a simple positive/negative result."
+clinicalContext: "Canine distemper virus (CDV) is a multisystemic infection with respiratory, gastrointestinal and neurological signs; antigen and antibody tests aid diagnosis. Quantitative CDV antigen testing supports confirmation of active infection, while CDV antibody testing supports assessment of vaccine-induced immunity. Point-of-care quantitative testing is valuable because it reports viral antigen concentration rather than a simple positive/negative result."
 biomarkers: ["canine-cdv"]
 relatedProducts: ["migi-dog-canine-distemper-virus-antibody-cdv-ab-rapid-quantitative-test-kit", "migi-dog-cdv-agcanine-distemper-virus-antigen-rapid-quantitative-test-kit", "migi-dog-cdv-cpv-cav-ab-rapid-quantitative-test-kit"]
 relatedBlogs: ["canine-distemper-testing-guide", "canine-infectious-disease-testing-guide", "canine-feline-antigen-vs-antibody-testing"]

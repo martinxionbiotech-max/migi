@@ -49,7 +49,7 @@ const fitDescription = (value: string) => {
   const slice = value.slice(0, 156);
   const sentence = Math.max(slice.lastIndexOf('. '), slice.lastIndexOf('! '), slice.lastIndexOf('? '));
   const cut = sentence > 100 ? sentence + 1 : slice.lastIndexOf(' ');
-  return slice.slice(0, cut > 100 ? cut : 156).replace(/[\s,;:\-]+$/, '') + '.';
+  return slice.slice(0, cut > 100 ? cut : 156).replace(/[\s,;:\-]+$/, '').replace(/\.+$/, '') + '.';
 };
 const brandTitle = fitTitle(title.includes('Migibio') || title.length + 10 > 60 ? title : `${title} — Migibio`);
 const metaDescription = fitDescription(description);

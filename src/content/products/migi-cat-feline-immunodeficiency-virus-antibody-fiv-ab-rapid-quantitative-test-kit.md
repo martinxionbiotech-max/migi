@@ -1,7 +1,7 @@
 ---
 title: "FIV-Ab Feline Immunodeficiency Virus Antibody Test Kit"
 slug: "migi-cat-feline-immunodeficiency-virus-antibody-fiv-ab-rapid-quantitative-test-kit"
-description: "Quantitative Feline Immunodeficiency Virus Antibody (FIV-Ab) fluorescence test for feline — 10–20 min results. ISO9001/GMP."
+description: "Quantitative Feline Immunodeficiency Virus Antibody (FIV-Ab) fluorescence test for feline — 10–20 min results. ISO9001/GMP. For veterinary use."
 category: "canine-feline"
 catNo: "MG-CA-R027"
 image: "/images/migi-cat-feline-immunodeficiency-virus-antibody-fiv-ab-rapid-quantitative-test-kit.png"

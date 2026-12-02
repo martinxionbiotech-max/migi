@@ -1,7 +1,7 @@
 ---
 title: "Dog Infectious Disease Testing: Parvo, Distemper, Corona"
 slug: "canine-infectious-disease-testing-guide"
-description: "A guide to canine infectious disease testing: parvo, distemper, coronavirus, adenovirus, Leishmania and Toxoplasma — when to test."
+description: "A guide to canine infectious disease testing: parvo, distemper, coronavirus, adenovirus, Leishmania and Toxoplasma — when to test. For veterinary care."
 pubDate: "2025-04"
 author: "Dr. Tang"
 category: "blog"

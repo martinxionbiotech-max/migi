@@ -1,7 +1,7 @@
 ---
 title: "Veterinary Diagnostic Certifications: CE, ISO and QC"
 slug: "veterinary-diagnostic-certifications-ce-iso-qc"
-description: "Veterinary diagnostic certifications: why CE IVDR does not apply to veterinary products, plus ISO 9001, ISO 13485, GMP, FDA CVM and NMPA."
+description: "Veterinary diagnostic certifications: why CE IVDR does not apply to veterinary products, plus ISO 9001, ISO 13485, GMP, FDA CVM and NMPA. For veterinary care."
 pubDate: "2026-08"
 author: "Dr. Tang"
 category: "blog"

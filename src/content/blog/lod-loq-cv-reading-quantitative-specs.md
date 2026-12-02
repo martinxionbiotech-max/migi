@@ -1,7 +1,7 @@
 ---
 title: "LOD, LOQ and CV: Reading a Quantitative Test's Real Specs"
 slug: "lod-loq-cv-reading-quantitative-specs"
-description: "A 'sensitive' test is a claim; LOD, LOQ and CV are the numbers that prove it. Here is how to read a spec sheet without being fooled."
+description: "A 'sensitive' test is a claim; LOD, LOQ and CV are the numbers that prove it. Here is how to read a spec sheet without being fooled. For veterinary care."
 pubDate: "2026-09-05"
 author: "Dr. Tang"
 dateModified: "2026-09-05"

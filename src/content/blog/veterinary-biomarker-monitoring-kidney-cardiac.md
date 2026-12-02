@@ -1,7 +1,7 @@
 ---
 title: "SDMA and NT-proBNP: Kidney and Heart Markers in Pets"
 slug: "veterinary-biomarker-monitoring-kidney-cardiac"
-description: "A guide to SDMA, cystatin C, NT-proBNP, cPL, CRP, SAA, cortisol and thyroid hormones — reference ranges and how quantitative testing helps."
+description: "A guide to SDMA, cystatin C, NT-proBNP, cPL, CRP, SAA, cortisol and thyroid hormones — reference ranges and how quantitative testing helps. For veterinary care."
 pubDate: "2026-08"
 author: "Dr. Tang"
 dateModified: "2026-08-29"

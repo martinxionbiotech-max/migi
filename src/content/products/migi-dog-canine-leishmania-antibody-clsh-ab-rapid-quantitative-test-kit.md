@@ -1,7 +1,7 @@
 ---
 title: "cLSH-Ab Canine Leishmania Antibody Test Kit"
 slug: "migi-dog-canine-leishmania-antibody-clsh-ab-rapid-quantitative-test-kit"
-description: "Quantitative Canine Leishmania Antibody (cLSH-Ab) fluorescence test for canine — 10–20 min results. For professional veterinary use."
+description: "Quantitative Canine Leishmania Antibody (cLSH-Ab) fluorescence test for canine — 10–20 min results. For professional veterinary use. For veterinary use."
 category: "canine-feline"
 catNo: "MG-CA-R024"
 image: "/images/migi-dog-canine-leishmania-antibody-clsh-ab-rapid-quantitative-test-kit.png"

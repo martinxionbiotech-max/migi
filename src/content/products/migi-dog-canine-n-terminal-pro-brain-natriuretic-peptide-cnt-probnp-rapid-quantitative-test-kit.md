@@ -1,7 +1,7 @@
 ---
 title: "Canine NT-proBNP Heart Test Kit"
 slug: "migi-dog-canine-n-terminal-pro-brain-natriuretic-peptide-cnt-probnp-rapid-quantitative-test-kit"
-description: "Quantitative Canine N-Terminal Pro-Brain Natriuretic Peptide (cNT-proBNP) fluorescence test for canine — 10–20 min results. ISO9001/GMP."
+description: "Quantitative Canine N-Terminal Pro-Brain Natriuretic Peptide (cNT-proBNP) fluorescence test for canine — 10–20 min results. ISO9001/GMP. For veterinary use."
 category: "canine-feline"
 catNo: "MG-CA-R019"
 image: "/images/migi-dog-canine-n-terminal-pro-brain-natriuretic-peptide-cnt-probnp-rapid-quantitative-test-kit.png"

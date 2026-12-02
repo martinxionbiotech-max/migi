@@ -1,7 +1,7 @@
 ---
 title: "Early Kidney Disease Detection in Dogs and Cats: SDMA"
 slug: "early-detection-chronic-kidney-disease-sdma-dogs-cats"
-description: "Creatinine waits until 60–70% of kidney function is gone; SDMA catches decline at 25–40% loss. Here's what that earlier window is worth."
+description: "Creatinine waits until 60–70% of kidney function is gone; SDMA catches decline at 25–40% loss. Here's what that earlier window is worth. For veterinary care."
 pubDate: "2026-09-05"
 author: "Dr. Tang"
 category: "blog"

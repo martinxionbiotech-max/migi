@@ -1,7 +1,7 @@
 ---
 title: "FIP in Cats: What a Coronavirus Test Can and Can't Say"
 slug: "feline-coronavirus-fip-testing"
-description: "A positive feline coronavirus test is not FIP — most infected cats never develop it. Here's the titre trap and what actually diagnoses FIP."
+description: "A positive feline coronavirus test is not FIP — most infected cats never develop it. Here's the titre trap and what actually diagnoses FIP. For veterinary care."
 pubDate: "2026-09-05"
 author: "Dr. Tang"
 category: "blog"

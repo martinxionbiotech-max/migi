@@ -1,7 +1,7 @@
 ---
 title: "FIA Analyzer ROI: Payback on an Immunofluorescence Reader"
 slug: "fia-analyzer-roi-payback"
-description: "How to calculate ROI and payback for a fluorescence immunoassay analyzer — margin per test, break-even volume, and worked examples."
+description: "How to calculate ROI and payback for a fluorescence immunoassay analyzer — margin per test, break-even volume, and worked examples. For veterinary care."
 pubDate: "2026-09"
 author: "Dr. Tang"
 category: "blog"

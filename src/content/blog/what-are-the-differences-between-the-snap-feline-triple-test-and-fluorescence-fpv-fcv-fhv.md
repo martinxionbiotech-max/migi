@@ -1,7 +1,7 @@
 ---
 title: "Feline Triple Test: Snap Line vs Fluorescence Number"
 slug: "what-are-the-differences-between-the-snap-feline-triple-test-and-fluorescence-fpv-fcv-fhv"
-description: "A Snap-style feline triple test gives a line; a fluorescence analyzer gives a number (titre). Here's what that difference changes."
+description: "A Snap-style feline triple test gives a line; a fluorescence analyzer gives a number (titre). Here's what that difference changes. For veterinary care."
 pubDate: "2026-09-05"
 author: "Dr. Tang"
 category: "blog"

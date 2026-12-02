@@ -1,7 +1,7 @@
 ---
 title: "Veterinary Immunofluorescence Analyzer: Four Key Decisions"
 slug: "how-to-choose-a-veterinary-immunofluorescence-analyzer"
-description: "Buying a fluorescence analyzer is a four-part decision: channels, test menu, cost per result and support. Here's how to weigh each."
+description: "Buying a fluorescence analyzer is a four-part decision: channels, test menu, cost per result and support. Here's how to weigh each. For veterinary care."
 pubDate: "2026-09-05"
 author: "Dr. Tang"
 category: "blog"

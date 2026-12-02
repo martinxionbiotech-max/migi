@@ -1,7 +1,7 @@
 ---
 title: "FPV-Ag Feline Panleukopenia Virus Antigen Test Kit"
 slug: "migi-cat-feline-panleukopenia-virus-antigen-fpv-ag-rapid-quantitative-test-kit"
-description: "Quantitative Feline Panleukopenia Virus Antigen (FPV-Ag) fluorescence test for feline — 10–20 min results. For professional veterinary use."
+description: "Quantitative Feline Panleukopenia Virus Antigen (FPV-Ag) fluorescence test for feline — 10–20 min results. For professional veterinary use. For veterinary use."
 category: "canine-feline"
 catNo: "MG-CA-R006"
 image: "/images/migi-cat-feline-panleukopenia-virus-antigen-fpv-ag-rapid-quantitative-test-kit.png"

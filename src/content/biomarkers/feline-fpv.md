@@ -1,7 +1,7 @@
 ---
 title: "Feline Panleukopenia Virus (FPV)"
 slug: "feline-fpv"
-description: "Feline panleukopenia antigen testing supports rapid confirmation of FPV infection; antibody testing supports vaccination monitoring."
+description: "Feline panleukopenia antigen testing supports rapid confirmation of FPV infection; antibody testing supports vaccination monitoring. For veterinary care."
 species: "feline"
 biomarker: "Feline panleukopenia virus antigen/antibody"
 method: "Fluorescence immunoassay (FICT)"

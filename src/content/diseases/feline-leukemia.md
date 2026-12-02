@@ -2,7 +2,7 @@
 title: "Feline Leukemia (FeLV)"
 slug: "feline-leukemia"
 species: "feline"
-clinicalContext: "Feline leukemia virus (FeLV) is a retrovirus spread readily through saliva and close contact that can cause cancer and immune suppression. FeLV antigen testing supports identification of infection, including asymptomatic carriers. Point-of-care quantitative testing provides an objective antigen result for retrovirus screening."
+clinicalContext: "Feline leukemia virus (FeLV) spreads through saliva and close contact and can cause cancer or immune suppression; antigen testing supports diagnosis. FeLV antigen testing supports identification of infection, including asymptomatic carriers. Point-of-care quantitative testing provides an objective antigen result for retrovirus screening."
 biomarkers: ["feline-felv"]
 relatedProducts: ["migi-cat-feline-leukemia-virus-antigen-felv-ag-rapid-quantitative-test-kit"]
 relatedBlogs: ["what-is-the-feline-leukemia-fiv-test", "feline-infectious-disease-testing-guide"]

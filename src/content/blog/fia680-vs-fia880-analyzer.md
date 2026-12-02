@@ -1,7 +1,7 @@
 ---
 title: "FIA680 vs FIA880: Which Analyzer Fits Your Practice"
 slug: "fia680-vs-fia880-analyzer"
-description: "A practical comparison of Migibio's FIA680 (single-channel) and FIA880 (six-channel) analyzers — throughput, footprint and clinic fit."
+description: "A practical comparison of Migibio's FIA680 (single-channel) and FIA880 (six-channel) analyzers — throughput, footprint and clinic fit. For veterinary care."
 pubDate: "2026-09"
 author: "Dr. Tang"
 category: "blog"
